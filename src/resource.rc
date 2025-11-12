@@ -1,0 +1,10 @@
+#include "resource.h"
+
+IDI_STANDARD ICON "res/app.ico"
+//IDI_SMALL ICON "res/app_small.ico"
+
+STRINGTABLE
+        BEGIN
+IDS_APP_TITLE "Standard App"
+IDC_STANDARD "StandardClass"   // <- добавьте эту строку
+END

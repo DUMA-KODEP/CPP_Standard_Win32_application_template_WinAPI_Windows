@@ -1,11 +1,48 @@
+# Build directories
+cmake-build-debug/
+build/
+out/
+cmake-build*/
+
+# CMake files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+
+# IDEs
+.vs/
+.vscode/
+.idea/
+
+# keep CLion run configurations and selected project settings
+!.idea/runConfigurations/
+!.idea/runConfigurations/*.xml
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+
 # Prerequisites
 *.d
 
-# Compiled Object files
-*.slo
-*.lo
+# Compiled / binary files
 *.o
 *.obj
+*.so
+*.dll
+*.ko
+*.elf
+*.slo
+*.lo
+
+# Compiled Dynamic libraries
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
 
 # Precompiled Headers
 *.gch
@@ -17,11 +54,6 @@
 # Debugger Files
 *.pdb
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
 # Fortran module files
 *.mod
 *.smod
@@ -31,11 +63,6 @@
 *.la
 *.a
 *.lib
-
-# Executables
-*.exe
-*.out
-*.app
 
 # debug information files
 *.dwo

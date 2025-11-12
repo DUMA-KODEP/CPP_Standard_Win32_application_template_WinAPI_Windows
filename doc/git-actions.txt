@@ -1,0 +1,11 @@
+git status
+git add .
+git add doc/Глава_1_Интерфейс_Windows-приложения.md
+git switch -c CMWAWW-002
+git commit -m "ISSUE#: CMWAWW-002: Глава_1_Интерфейс_Windows-приложения.md Description: Добавление файла Глава_1_Интерфейс_Windows-приложения.md"
+git push -u origin CMWAWW-002
+git switch main
+git pull origin main
+
+
+
