@@ -1,0 +1,2 @@
+# CPP_Standard_Win32_application_template_WinAPI_Windows
+Стандартная заготовка Win32-приложения
